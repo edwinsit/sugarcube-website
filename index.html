@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sugarcube</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="loading">
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <img src="assets/logo-white.svg" alt="" class="loader-logo">
+    <div class="loader-counter">
+      <span class="loader-number" id="loaderNumber">0</span>
+      <span class="loader-percent">%</span>
+    </div>
+    <div class="loader-bar" id="loaderBar"></div>
+  </div>
+
+  <!-- Morphing Nav -->
+  <nav class="morph-nav" id="morphNav">
+    <div class="morph-nav-inner">
+      <div class="morph-nav-logo">
+        <img src="assets/logo-white.svg" alt="Sugarcube" class="morph-nav-logo-icon">
+        <span class="morph-nav-logo-text">sugarcube</span>
+      </div>
+      <img src="assets/email-icon.svg" alt="" class="morph-nav-email">
+      <a href="https://form.typeform.com/to/v4826jwn" target="_blank" class="btn btn-teal morph-nav-btn">Join the waitlist</a>
+    </div>
+  </nav>
+
+  <!-- Hero pinned wrapper -->
+  <div class="hero-wrapper" id="heroWrapper">
+    <section class="section hero" id="hero">
+      <div class="hero-bg" id="heroBg">
+        <img src="assets/hero-bg.jpg" alt="" class="hero-bg-img">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="nav-spacer"></div>
+        <div class="hero-text" id="heroText">
+          <h1 class="hero-headline">
+            <em>Send</em> a little sweetness.<br>
+            <em>Make</em> a real connection.
+          </h1>
+          <p class="hero-subtext">
+            Get a nudge when someone nearby wants to say hi.
+          </p>
+          <a href="https://form.typeform.com/to/v4826jwn" target="_blank" class="btn btn-cream">Join the waitlist</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Lonely pinned wrapper (text reveal + avatars + slide-up exit) -->
+  <div class="lonely-wrapper" id="lonelyWrapper">
+    <div class="lonely-sticky">
+      <!-- Lonely layer (slides up to exit) -->
+      <section class="section lonely" id="lonely">
+        <div class="lonely-inner" id="lonelyInner">
+          <div class="avatars">
+            <div class="avatar"><img src="assets/person-1.jpg" alt=""></div>
+            <div class="avatar"><img src="assets/person-2.jpg" alt=""></div>
+            <div class="avatar"><img src="assets/person-3.jpg" alt=""></div>
+            <div class="avatar"><img src="assets/person-4.jpg" alt=""></div>
+            <div class="avatar"><img src="assets/person-5.jpg" alt=""></div>
+            <div class="avatar"><img src="assets/person-6.jpg" alt=""></div>
+          </div>
+          <p class="lonely-text" id="lonelyText"></p>
+        </div>
+      </section>
+
+      <!-- Horizontal scenes layer (revealed behind lonely) -->
+      <div class="scenes-layer">
+        <div class="scenes-track" id="scenesTrack">
+
+          <section class="section scene dinner-scene">
+            <div class="scene-bg">
+              <img src="assets/dinner-bg.jpg" alt="" class="scene-bg-img">
+            </div>
+            <p class="scene-text" data-text="You see someone you might like at dinner, but you never say hi.."></p>
+          </section>
+
+          <section class="section scene cafe-scene">
+            <div class="scene-bg">
+              <img src="assets/cafe-bg.jpg" alt="" class="scene-bg-img">
+              <div class="scene-overlay"></div>
+            </div>
+            <p class="scene-text" data-text="You're at a caf&eacute;, headphones off, hoping someone will start a conversation. No one does.."></p>
+          </section>
+
+          <section class="section cta">
+            <p class="cta-text" data-text="What if there was a way to say 'I noticed you' without saying 'I want something from you'?"></p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-tagline">coming soon to uni campuses - 2026</p>
+    <div class="footer-logo">
+      <img src="assets/logo-white.svg" alt="Sugarcube" class="footer-logo-icon">
+      <span class="footer-logo-text">sugarcube</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
